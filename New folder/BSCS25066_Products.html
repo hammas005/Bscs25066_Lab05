@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>DesiDelights - Products</title>
+    <link rel="stylesheet" href="BSCS25066_style.css" />
+    <style>
+        body {
+            background-color: black;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="navbar">
+        <nav>
+            <ul>
+                <li><a href="BSCS25066_Home.html">HOME</a></li>
+                <li><a href="BSCS25066_Products.html" class="active">PRODUCTS</a></li>
+                <li><a href="BSCS25066_Contact.html">ABOUT US</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="product-box desi-section">
+        <h2>Desi Section</h2>
+        <div class="product-item">
+            <img src="/img/bscs25066_img2.jpeg" alt="Biryani" />
+            <h3>Biryani</h3>
+            <p>Price: PKR 500</p>
+            <p>Status: In Stock</p>
+            <button onclick="checkStock('Biryani', true)">Buy</button>
+        </div>
+        <div class="product-item">
+            <img src="/img/bscs25066_img3.jpeg" alt="Karahi" />
+            <h3>Karahi</h3>
+            <p>Price: PKR 600</p>
+            <p>Status: In Stock</p>
+            <button onclick="checkStock('Karahi', true)">Buy</button>
+        </div>
+        <div class="product-item">
+            <img src="/img/bscs25066_img4.jpeg" alt="Pulao" />
+            <h3>Pulao</h3>
+            <p>Price: PKR 400</p>
+            <p>Status: Out of Stock</p>
+            <button onclick="checkStock('Pulao', false)">Buy</button>
+        </div>
+    </section>
+
+    <section class="product-box fast-food-section">
+        <h2>Fast Food</h2>
+        <div class="product-item">
+            <img src="/img/bscs25066_img6.jpeg" alt="Pizza" />
+            <h3>Pizza</h3>
+            <p>Price: PKR 800</p>
+            <p>Status: In Stock</p>
+            <button onclick="checkStock('Pizza', true)">Buy</button>
+        </div>
+        <div class="product-item">
+            <img src="/img/bscs25066_img7.jpeg" alt="Pasta" />
+            <h3>Pasta</h3>
+            <p>Price: PKR 350</p>
+            <p>Status: Out of Stock</p>
+            <button onclick="checkStock('Pasta', false)">Buy</button>
+        </div>
+    </section>
+
+    <section class="product-box beverages-section">
+        <h2>Beverages</h2>
+        <div class="product-item">
+            <img src="/img/bscs25066_img8.jpeg" alt="Cold Drink Half Liter" />
+            <h3>Cold Drink (0.5 L)</h3>
+            <p>Price: PKR 100</p>
+            <p>Status: In Stock</p>
+            <button onclick="checkStock('Cold Drink (0.5 L)', true)">Buy</button>
+        </div>
+        <div class="product-item">
+            <img src="/img/bscs25066_img8.jpeg" alt="Cold Drink Full Liter" />
+            <h3>Cold Drink (1 L)</h3>
+            <p>Price: PKR 180</p>
+            <p>Status: In Stock</p>
+            <button onclick="checkStock('Cold Drink (1 L)', true)">Buy</button>
+        </div>
+    </section>
+
+    <footer>
+        <p>Contact Us:</p>
+        <p>Cell: +92 300 1234567 | Email: info@desidelights.com | Location: Karachi, Pakistan</p>
+    </footer>
+
+   <script src="bscs25066_script.js"></script>
+</body>
+</html>
